@@ -1,16 +1,36 @@
-# ui
+# Flutter Fancy UI
 
-A new Flutter project.
+A clean and modern **Flutter UI design** for an e-commerce style product screen.  
+This project focuses purely on **UI/UX**, layout structuring, and visual design using Flutter widgets.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Preview
+This UI represents a **fashion product detail page** with:
+- Full-screen background image
+- Gradient overlay
+- Product title, price & discount
+- Star rating
+- Color selection
+- Wishlist & cart actions
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Features
+- Full screen responsive layout
+- Stack + Gradient based design
+- Clean Material UI
+- Icon based actions (Back, Share, Wishlist, Cart)
+- Minimal & modern look
+- Beginner friendly code structure
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tech Stack
+- **Flutter**
+- **Dart**
+- Material & Cupertino Widgets
+
+---
+
+## 📂 Project Structure
